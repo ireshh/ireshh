@@ -12,7 +12,7 @@
 
 ### 👨‍💻 About Me
 
-I am a multidisciplinary Master's student in **International Design Business Management (IDBM)** at **Aalto University** (Class of 2028) with a **BSc in Computer and Data Science** from the **University of Helsinki** (GPA 4.31/5.0). Based in the Helsinki/Espoo area, I work at the intersection of technology, design, and business—combining software development and data science with stakeholder consulting, community leadership, and large-scale event production.
+I am a multidisciplinary Master's student in **International Design Business Management (IDBM)** at **Aalto University** (Class of 2028) with a **BSc in Computer and Data Science** from the **University of Helsinki** (GPA 4.31/5.0). Based in the Helsinki/Espoo area, I work at the intersection of technology, design, and business—combining software development and data science with stakeholder consulting, and community leadership.
 
 * 🎓 **Education:**
   * **MSc in International Design Business Management (IDBM)** — *Aalto University* (2026–2028)
