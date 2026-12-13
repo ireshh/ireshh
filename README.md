@@ -2,7 +2,7 @@
 
 # Hi there 👋, I'm Iresh Gupta
 
-**Computer & Data Science Graduate | Problem Solver | Hackathon Builder**
+**MSc Student in International Design Business Management (Aalto) | BSc in Computer & Data Science (UH)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ireshh/) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ireshgupta@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ireshh)
 
@@ -12,11 +12,17 @@
 
 ### 👨‍💻 About Me
 
-I am a Computer and Data Science graduate from the **University of Helsinki** (BSc, GPA 4.31/5.0) based in Helsinki, Finland. I bridge technical development with business consulting—having delivered multi-disciplinary projects through **Aalto University's ITP program** (for Kela and Aalto Communications) alongside building data science, computer vision, and full-stack applications.
+I am a multidisciplinary Master's student in **International Design Business Management (IDBM)** at **Aalto University** (Class of 2028) with a **BSc in Computer and Data Science** from the **University of Helsinki** (GPA 4.31/5.0). Based in the Helsinki/Espoo area, I work at the intersection of technology, design, and business—combining software development and data science with stakeholder consulting, community leadership, and large-scale event production.
 
-* 🎓 **Education:** BSc in Computer & Data Science — *University of Helsinki*
-* 🏆 **Hackathons:** Winner of the *Best Augmentation Award* at the **Aaltoes Computer Vision Hackathon** & competitor at **Junction 2024** (Fingrid Challenge)
-* 🤝 **Community:** Board Member & Company Outreach Responsible at [@integralis-ry](https://github.com/integralis-ry) and developer at [@ISDC-Helsinki](https://github.com/ISDC-Helsinki)
+* 🎓 **Education:**
+  * **MSc in International Design Business Management (IDBM)** — *Aalto University* (2026–2028)
+  * **BSc in Computer & Data Science** — *University of Helsinki* (2023–2026)
+* 🏛️ **Leadership & Representation:**
+  * **IDBM Klubi Board Member** (Treasurer) & **IDBM Programme Halloped** (Student Representative) at *Aalto University*
+  * Former **Board Member** (Company Outreach & Event Space Officer) at [@integralis-ry](https://github.com/integralis-ry) and developer at [@ISDC-Helsinki](https://github.com/ISDC-Helsinki)
+* 💼 **Consulting & Event Highlights:**
+  * Business Project Consultant through Aalto's **Information Technology Program (ITP)** for *Aalto Communications* and *Kela*
+* 🏆 **Hackathons:** Winner of the *Best Augmentation Award* at the **Aaltoes Computer Vision Hackathon**
 * 🌍 **Languages:** English (Proficient), Hindi (Native), Finnish (Beginner), Swedish (Beginner)
 
 ---
@@ -32,18 +38,6 @@ I am a Computer and Data Science graduate from the **University of Helsinki** (B
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
 
 </div>
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[hackathon-cv-aaltoes](https://github.com/ireshh/hackathon-cv-aaltoes)** | 🏆 *Best Augmentation Award* — Team submission for the Aaltoes Computer Vision Hackathon. | `Python` `Computer Vision` |
-| **[ElevateR](https://github.com/opturtio/ElevateR)** | *"Elevated Route for your convenience"* — Data science model & app tracking public transport travel times. | `Python` `JavaScript` |
-| **[splitbit](https://github.com/ISDC-Helsinki/splitbit)** | Collaborative expense-tracking and cost-keeping application built for friends and households. | `Svelte` `JavaScript` |
-| **[physical-ai-hackathon](https://github.com/ireshh/physical-ai-hackathon)** | Robotics and physical AI challenge developed at the LUMI Hackathon hosted at Illusian. | `Python` `Robotics` |
-| **[nexpo-neppi](https://github.com/ireshh/nexpo-neppi)** | Modern web platform developed for NEPPI. | `TypeScript` |
 
 ---
 
